@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import AuthFromWrapper from '../../../components/AuthFormWrapper';
+import AuthFormWrapper from '../../../components/AuthFormWrapper';
 import SocialAuth from '../../../components/SocialAuth';
 import Link from 'next/link';
 import { toast } from 'react-toastify';
@@ -59,7 +59,7 @@ const LoginPage = () => {
     };
 
     return (
-        <AuthFromWrapper title="Login">
+        <AuthFormWrapper title="Login">
             <form onSubmit={handleSubmit} className="space-y-5 w-full">
                 <div className="space-y-2">
                     <label htmlFor="email" className="text-sm font-medium text-gray-700">Email</label>
@@ -138,7 +138,7 @@ const LoginPage = () => {
                     </Link>
                 </p>
             </form>
-        </AuthFromWrapper>
+        </AuthFormWrapper>
     );
 };
 
